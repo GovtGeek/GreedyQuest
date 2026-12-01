@@ -17,7 +17,6 @@ local function ItemModifiedClickHook(self, button)
 	if type(C_Item) == "table" then
 		linkedItemName = C_Item.GetItemInfo(itemID)
 		linkedItemValue = select(11, C_Item.GetItemInfo(itemID))
-      print(linkedItemName, linkedItemValue)
 	else
 		linkedItemName = GetItemInfo(itemID)
 		linkedItemValue = select(11, GetItemInfo(itemID))
